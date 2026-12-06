@@ -180,10 +180,3 @@ Local assets, restrictive content policies, bounded file imports and isolated un
 [Evidence matrix / Matriz de evidências](docs/homologation-1.0.1.md): 10/10 internal acceptance, including 3 points of maintainer-reported manual tests; no external certification. Em 27/11/2026, o idealizador confirmou aprovação dos três grupos de testes manuais no candidato 1.0.1 (Chrome/Edge no Windows, Microsoft Defender atualizado sem detecções e revisão visual/teclado/acessibilidade) e autorizou a publicação. Resultados relatados, não reexecutados independentemente; logs do Defender, versões de navegador e capturas não fornecidos. / On 27 Nov 2026, the maintainer reported passing all three manual acceptance groups on candidate 1.0.1 and authorized publication. No independent rerun, raw Defender logs, browser versions or screenshots supplied.
 
 **Download 1.0.1:** [ZIP](https://kgasil.github.io/rubedo/downloads/Rubedo-Mini-v1.0.1-install.zip) · [SHA-256](downloads/SHA256SUMS.txt). Exact tested package retains the RC label in its popup to preserve the verified bytes. No antivirus certification or store listing.
-
-<!-- kg-vinculum-20261206 -->
-## Vinculum — Connection & Automation
-
-Nova frente comercial transversal da K&G Vision: automação multissetorial de atendimento, vendas, manutenção, reparos e agendamentos pelo WhatsApp. Demonstrações públicas ilustrativas; consultas para propostas de assinatura abertas, ativação condicionada à validação técnica. Os cinco pilares GRAAL e os estados de segurança, licenças e distribuição existentes permanecem inalterados. / New cross-cutting commercial initiative: multi-industry WhatsApp automation for service, sales, maintenance, repairs and scheduling. Illustrative public demos; subscription inquiries open, activation subject to technical validation. Existing five GRAAL pillars and distribution, licensing and security statuses remain unchanged.
-
-[Site / Website](https://kgasil.github.io/vinculum/) · [Roadmap](https://github.com/Kgasil/kgasil.github.io/blob/main/vinculum/README.md)
