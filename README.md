@@ -180,3 +180,11 @@ Local assets, restrictive content policies, bounded file imports and isolated un
 [Evidence matrix / Matriz de evidências](docs/homologation-1.0.1.md): 10/10 internal acceptance, including 3 points of maintainer-reported manual tests; no external certification. Em 27/11/2026, o idealizador confirmou aprovação dos três grupos de testes manuais no candidato 1.0.1 (Chrome/Edge no Windows, Microsoft Defender atualizado sem detecções e revisão visual/teclado/acessibilidade) e autorizou a publicação. Resultados relatados, não reexecutados independentemente; logs do Defender, versões de navegador e capturas não fornecidos. / On 27 Nov 2026, the maintainer reported passing all three manual acceptance groups on candidate 1.0.1 and authorized publication. No independent rerun, raw Defender logs, browser versions or screenshots supplied.
 
 **Download 1.0.1:** [ZIP](https://kgasil.github.io/rubedo/downloads/Rubedo-Mini-v1.0.1-install.zip) · [SHA-256](downloads/SHA256SUMS.txt). Exact tested package retains the RC label in its popup to preserve the verified bytes. No antivirus certification or store listing.
+
+
+<!-- kg-iris-independent -->
+### Soluções independentes da K&G Vision / Independent K&G Vision solutions
+
+[Nexus](https://kgasil.github.io/nexus/) · [Vinculum](https://kgasil.github.io/vinculum/) · [Iris](https://kgasil.github.io/iris/)
+
+Iris — Human-Centered AI Assistance: assistência conversacional contextual por voz e tela, em concepção, com acessibilidade desde o início. Não integra os cinco pilares do GRAAL. / Real-time contextual AI assistance, concept stage, with accessibility by design. Separate from the five GRAAL pillars.
